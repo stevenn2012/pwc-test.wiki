@@ -3,7 +3,8 @@ La pagina cuenta con un menú dinámico que se ajusta dependiendo de si el usuar
 
 El usuario para acceder es:
 
-Usuario: pwctest@pwc.com.co, 
+Usuario: pwctest@pwc.com.co
+
 Contraseña: Pwc2018*
  
 Una vez logueado aparecerá un texto que dice "bienvenido" al dar clic en este se abrirá una pagina que permitirá ingresar el nombre del usuario, una vez se ingrese el nombre y se guarde, este se mostrará junto con el mensaje de bienvenida.
